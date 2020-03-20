@@ -1,1 +1,1 @@
-Welcome to the Audio-Organiser wiki!
+Witam na naszej skromniej stronie DOMOwej.
