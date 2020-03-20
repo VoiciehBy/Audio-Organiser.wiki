@@ -1,4 +1,4 @@
-Welcome to the Audio-Organiser wiki!
+Witamy w wiki projektu pt.  ,,Audio-Organiser" !!1
 # Nasz Projekt
 #Ostatnio zaaktualizowano: 20-03-2020#
 
