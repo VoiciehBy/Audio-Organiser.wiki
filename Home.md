@@ -1,4 +1,5 @@
 Witamy na naszej stronie DOMOwej.
+![Logo](https://cdn.discordapp.com/attachments/673890180528341002/690669147163721760/Logo.png)
 # Skład grupy:
 - Dominik Leśniewski
 - Rafał Kurzdym
