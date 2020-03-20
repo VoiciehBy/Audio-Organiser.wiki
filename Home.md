@@ -1,7 +1,16 @@
 Witamy w wiki projektu pt.  ,,Audio-Organiser" !!1
-# Nasz Projekt
-#Ostatnio zaaktualizowano: 20-03-2020#
+# Skład grupy:
+- Dominik Leśniewski
+- Rafał Kurzdym
+- Wojciech Białek
 
+# Temat projektu:
+Zarządzanie plikami audio
+# Rodzaj aplikacji:
+Desktopowa
+# Języki programowania:
+C#
+# Nasz Projekt
 Tworzymy aplikację desktopową do zarządzania plikami audio (np. muzyką).
 
 Prawdopodobnie każdy z nas ma na komputerze jakieś pliki audio. Mogą to być nagrania, audiobooki, muzyka, pojedyncze dźwięki czy cokolwiek innego. Mimo że systemy operacyjne oferują nam tworzenie skrótów czy też wyszukiwanie plików to w przypadku gdy chcemy zarządzać dużą ich ilością przydałaby się do tego jakaś aplikacja. Właśnie taką aplikację mamy zamiar napisać, wykorzystując przy tym język C# i bazę danych SQL.
