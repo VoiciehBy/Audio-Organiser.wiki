@@ -1,4 +1,4 @@
-Witamy na naszej skromniej stronie DOMOwej.
+Witamy na naszej stronie DOMOwej.
 # Skład grupy:
 - Dominik Leśniewski
 - Rafał Kurzdym
