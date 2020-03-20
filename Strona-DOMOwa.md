@@ -1,1 +1,0 @@
-Witam na naszej skromniej stronie DOMOwej.
