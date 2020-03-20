@@ -1,4 +1,4 @@
-Witamy w wiki projektu pt.  ,,Audio-Organiser" !!1
+Witamy na naszej skromniej stronie DOMOwej.
 # Skład grupy:
 - Dominik Leśniewski
 - Rafał Kurzdym
