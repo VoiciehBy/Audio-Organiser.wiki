@@ -12,7 +12,7 @@ Desktopowa
 # Języki programowania:
 C#
 # Nasz Projekt
-Tworzymy aplikację desktopową do zarządzania plikami audio (np. muzyką).
+Tworzymy aplikację desktopową do zarządzania plikami audio (np. muzyką). Obsługiwane formaty to: mp3, wav, wma.
 
 Prawdopodobnie każdy z nas ma na komputerze jakieś pliki audio. Mogą to być nagrania, audiobooki, muzyka, pojedyncze dźwięki czy cokolwiek innego. Mimo że systemy operacyjne oferują nam tworzenie skrótów czy też wyszukiwanie plików to w przypadku gdy chcemy zarządzać dużą ich ilością przydałaby się do tego jakaś aplikacja. Właśnie taką aplikację mamy zamiar napisać, wykorzystując przy tym język C# i bazę danych SQL.
 
